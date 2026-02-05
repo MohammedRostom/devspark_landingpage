@@ -1,0 +1,107 @@
+{
+  "data": {
+    "trackModelSection": [
+      {
+        "id": 0,
+        "iconPath": "lib/assets/img/ui.png",
+        "name": "UI UX Design"
+      },
+      {
+        "id": 1,
+        "iconPath": "lib/assets/img/apps.png",
+        "name": "Mobile Development"
+      },
+      {
+        "id": 2,
+ "iconPath": "lib/assets/img/web.png",
+        "name": "Web Development"
+      },
+      {
+        "id": 3,
+       "iconPath": "lib/assets/img/dash.png",
+        "name": "Dashboards"
+      },
+      {
+        "id": 4,
+        "iconPath": "lib/assets/img/produ.png",
+        "name": "Production V 1.0"
+      }
+    ],
+    "whoAreModelSection": [
+      {
+        "id": 0,
+        "iconPath": "lib/assets/svg/whoWe/team.svg",
+        "title": "Startup-friendly",
+        "subTitle": "Team"
+      },
+      {
+        "id": 1,
+        "iconPath": "lib/assets/svg/whoWe/fast.svg",
+        "title": "Fast Work",
+        "subTitle": "Turnaround"
+      },
+      {
+        "id": 2,
+        "iconPath": "lib/assets/svg/whoWe/proo.svg",
+        "title": "5+",
+        "subTitle": "Projects Delivered"
+      }
+    ],
+    "servisesModelSection": [
+      {
+        "id": 0,
+        "iconPath": "lib/assets/svg/whatDo/uiux.svg",
+        "title": "UI/UX Design",
+        "subTitle": "User-centered designs that are both beautiful and functional."
+      },
+      {
+        "id": 1,
+       "iconPath": "lib/assets/svg/whatDo/web.svg",
+        "title": "Web Development",
+        "subTitle": "Fast, scalable web applications using modern frameworks like React and Next.js."
+      },
+      {
+        "id": 2,
+       "iconPath": "lib/assets/svg/whatDo/mobile.svg",
+        "title": "Mobile Development ",
+        "subTitle": "Cross-platform mobile apps with flutter or native performance and beautiful UI."
+      },
+      {
+        "id": 3,
+       "iconPath": "lib/assets/svg/whatDo/back.svg",
+        "title": "Backend & Dashboards",
+        "subTitle": "Robust server-side solutions and RESTful APIs for your Dashboards applications."
+      }
+    ],
+    "teamWorkModelSection": [
+      {
+        "id": 0,
+        "iconPath": "lib/assets/svg/howWork/plan.svg",
+        "title": "Discover & Planning (UX)",
+        "subTitle": "Understanding your vision and defining the roadmap."
+      },
+      {
+        "id": 1,
+   "iconPath": "lib/assets/svg/howWork/desgin.svg",
+        "title": "UI Design",
+        "subTitle": "Creating beautiful and intuitive user experiences."
+      },
+      {
+        "id": 2,
+      "iconPath": "lib/assets/svg/howWork/dev.svg",
+        "title": "Development & Testing",
+        "subTitle": "Building with clean code and thorough quality checks."
+      },
+      {
+        "id": 3,
+      "iconPath": "lib/assets/svg/howWork/product.svg",
+        "title": "Launch & Support",
+        "subTitle": "Going live and providing ongoing maintenance."
+      }
+    ]
+
+
+  }
+}
+
+
